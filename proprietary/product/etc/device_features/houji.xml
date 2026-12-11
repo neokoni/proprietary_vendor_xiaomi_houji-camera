@@ -672,6 +672,9 @@
 <!-- Power BEGIN -->
     <!-- whether support extreme mode only support perseus-->
     <bool name="support_extreme_battery_saver">false</bool>
+    <!-- MIUI ADD: Power_UnionPowerCore -->
+    <bool name="support_power_seg_bpf_track">true</bool>
+    <!-- END Power_UnionPowerCore -->
 <!-- Power END -->
 
 <!-- Memory BEGIN -->

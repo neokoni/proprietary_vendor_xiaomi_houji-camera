@@ -33,7 +33,7 @@ cc_prebuilt_library_shared {
                 "libandroid",
                 "libandroid_runtime",
                 "libbase",
-                "libmedia_jni_utils",
+                "libmedia_jni_utils.xiaomi",
                 "libnativehelper",
                 "libnativewindow",
                 "libui",
@@ -71,8 +71,34 @@ cc_prebuilt_library_shared {
                 "libvndksupport",
                 "libxml2",
                 "libandroid",
-                "libmedia_jni_utils",
+                "libmedia_jni_utils.xiaomi",
                 "libui",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmedia_jni_utils.xiaomi",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system/lib64/libmedia_jni_utils.xiaomi.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libui",
+                "libutils",
                 "libc++",
                 "libc",
                 "libm",
